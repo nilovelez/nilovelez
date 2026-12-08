@@ -5,7 +5,7 @@ formato:
 fecha: 2024-01-12
 evento:
 comunidad: "[[comunidad-quedadas-wordpress-online]]"
-lugar: "Quedadas WordPress en Español"
+lugar: Quedadas WordPress Online
 idioma: es
 coponentes:
 web_sesion: "https://www.meetup.com/quedadas-wordpress/events/298372322/"
